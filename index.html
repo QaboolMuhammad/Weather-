@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Premium Weather App</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="search-wrapper">
+        <input type="text" id="search" placeholder="Search city..." autocomplete="off">
+        <button onclick="searchCity()">🔍</button>
+        <button onclick="getLocation()">📍</button>
+        <div id="suggestions"></div>
+    </div>
+
+    <!-- Premium Error -->
+    <div id="error" class="error"></div>
+
+    <div class="card" id="card">
+        <h2 id="city">--</h2>
+        <h1 id="temp">--°C</h1>
+        <p id="condition">--</p>
+        <div>🌬️ <span id="wind">--</span> km/h</div>
+    </div>
+
+</div>
+
+<footer>Developed By Qabool Ali ❤️</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
